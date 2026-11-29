@@ -66,6 +66,7 @@ public sealed class AuthTestHost : IAsyncDisposable
         services.AddScoped<IUserService, UserService>();
         services.AddScoped<ISessionService, SessionService>();
         services.AddScoped<IAccountService, AccountService>();
+        services.AddScoped<IAdminUserService, AdminUserService>();
 
         // Runs last, so a test can override anything registered above
         configure?.Invoke(services);

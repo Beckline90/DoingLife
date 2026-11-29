@@ -26,4 +26,8 @@ public static class ErrorCodes
     public const string EmailNotSent = "Email_not_send";
     public const string PasswordUnchanged = "Password_Unchanged";
     public const string AccountCloseFailed = "account_close_failed";
+    public const string UserNotEligible = "user_not_eligible";
+    public const string CannotModifySuperAdmin = "cannot_modify_super-admin";
+    public const string GrantFailed = "grant_failed";
+    public const string RevokeFailed = "revoke_failed";
 }

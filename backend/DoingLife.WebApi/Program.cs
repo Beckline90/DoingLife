@@ -52,6 +52,7 @@ namespace DoingLife.WebApi
             builder.Services.AddScoped<ISessionService, SessionService>();
             builder.Services.AddScoped<StudyCatalogSeeder>();
             builder.Services.AddScoped<RoleBootstrapper>();
+            builder.Services.AddScoped<IAdminUserService, AdminUserService>();
 
             builder.Services.AddAuthorizationBuilder()
                 .AddPolicy(PolicyNames.CatalogEdit, p => p.RequireRole(RoleNames.SuperAdmin, RoleNames.Editor))
